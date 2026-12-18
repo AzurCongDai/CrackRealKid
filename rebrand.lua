@@ -13,7 +13,7 @@
 
 local CFG = {
     NewName    = "Realkid Crack 1.0.0",
-    NewDiscord = "discord.gg/cuamay",
+    NewDiscord = "https://discord.gg/Sx73nFH86",
     OldBrands  = { "RealKid", "Real Kid", "RealKidHub", "realkidhub", "Immortal" },
 
     -- điền từ output của find_brand.lua:  ["rbxassetid://TEM_GOC"] = "rbxassetid://LOGO_MAY"
