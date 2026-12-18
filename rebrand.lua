@@ -12,7 +12,7 @@
 ]]
 
 local CFG = {
-    NewName    = "Fruit Hub VN",
+    NewName    = "Realkid Crack 1.0.0",
     NewDiscord = "discord.gg/cuamay",
     OldBrands  = { "RealKid", "Real Kid", "RealKidHub", "realkidhub", "Immortal" },
 
